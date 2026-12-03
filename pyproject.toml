@@ -11,7 +11,7 @@ authors = [
 ]
 readme = "README.md"
 dependencies = [
-    "numpy<2.0.0",
+    #"numpy<2.0.0",
     "jupyterhub",
     "jupyterlab",
     "notebook",
